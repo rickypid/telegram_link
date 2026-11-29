@@ -9,11 +9,15 @@ const username = 'test_username';
 
 void main() {
   test('generate phone url', () {
-    expect(TelegramLink(phoneNumber: phoneNumber).toString(),
-        'http://t.me/+3912345678');
+    expect(
+      TelegramLink(phoneNumber: phoneNumber).toString(),
+      'http://t.me/+3912345678',
+    );
   });
   test('generate username url', () {
-    expect(TelegramLink(username: username).toString(),
-        'http://t.me/test_username');
+    expect(
+      TelegramLink(username: username).toString(),
+      'http://t.me/test_username',
+    );
   });
 }

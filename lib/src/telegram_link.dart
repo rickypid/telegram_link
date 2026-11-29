@@ -1,16 +1,11 @@
 class TelegramLink {
-  static Uri telegramUri(
-          {Map<String, dynamic>? queryParameters, required String path}) =>
-      Uri.http(
-        't.me',
-        path,
-        queryParameters,
-      );
+  static Uri telegramUri({
+    Map<String, dynamic>? queryParameters,
+    required String path,
+  }) => Uri.http('t.me', path, queryParameters);
 
-  TelegramLink({
-    this.username,
-    this.phoneNumber,
-  }) : assert(phoneNumber != null || username != null);
+  TelegramLink({this.username, this.phoneNumber})
+    : assert(phoneNumber != null || username != null);
 
   /// Destination phone number.
   ///
@@ -35,10 +30,9 @@ class TelegramLink {
   }
 
   Uri getUri() {
-    String path =
-        phoneNumber != null ? phoneNumber!.replaceAll(' ', '') : username!;
-    return telegramUri(
-      path: path,
-    );
+    String path = phoneNumber != null
+        ? phoneNumber!.replaceAll(' ', '')
+        : username!;
+    return telegramUri(path: path);
   }
 }
