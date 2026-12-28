@@ -6,3 +6,6 @@
 build/
 
 .idea/
+
+# Lockfiles are not committed for library packages
+pubspec.lock
