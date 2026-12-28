@@ -7,6 +7,7 @@
 
 [![Package Issue](https://img.shields.io/github/issues/rickypid/telegram_link)](https://github.com/rickypid/telegram_link/issues)
 ![Package License](https://img.shields.io/github/license/rickypid/telegram_link)
+[![Support on Ko-fi](https://img.shields.io/badge/support-Ko--fi-ff5e5b?logo=kofi&logoColor=white)](https://ko-fi.com/insideappsrl)
 
 simple library for generating telegram links. It is possible to generate links with number or username.
 

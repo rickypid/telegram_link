@@ -2,6 +2,8 @@ name: telegram_link
 description: simple library for generating telegram links. It is possible to generate links with number or username
 version: 1.1.0
 repository: https://github.com/rickypid/telegram_link
+funding:
+  - https://ko-fi.com/insideappsrl
 
 environment:
   sdk: ^3.11.0
